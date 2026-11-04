@@ -2065,3 +2065,6 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 2184,17,12,25,null,Juno/TROUBLE_STUDENT.webp,legendary,Trouble Student,null,null,1610
 2185,43,9,25,null,Kiriko/FORGED_CHAMPION.webp,legendary,Forged Champion,null,null,null
 2186,43,12,25,null,Kiriko/TROUBLE_STUDENT.webp,legendary,Trouble Student,null,null,1602
+2187,46,19,25,null,Domina/BRILLIANT.webp,epic,Brilliant,null,null,null
+2188,50,19,25,null,Mizuki/BRILLIANT.webp,epic,Brilliant,null,null,null
+2189,31,19,25,null,Sojourn/BRILLIANT.webp,epic,Brilliant,null,null,null

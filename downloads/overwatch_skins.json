@@ -2064,6 +2064,9 @@
 {"id":2183,"id_hero":3,"id_category":9,"id_season":25,"year":null,"image_url":"Baptiste/FORGED_CHAMPION.webp","rarity":"legendary","name":"Forged Champion","id_category_secondary":null,"id_condition":null,"recolor_of":null},
 {"id":2184,"id_hero":17,"id_category":12,"id_season":25,"year":null,"image_url":"Juno/TROUBLE_STUDENT.webp","rarity":"legendary","name":"Trouble Student","id_category_secondary":null,"id_condition":null,"recolor_of":1610},
 {"id":2185,"id_hero":43,"id_category":9,"id_season":25,"year":null,"image_url":"Kiriko/FORGED_CHAMPION.webp","rarity":"legendary","name":"Forged Champion","id_category_secondary":null,"id_condition":null,"recolor_of":null},
-{"id":2186,"id_hero":43,"id_category":12,"id_season":25,"year":null,"image_url":"Kiriko/TROUBLE_STUDENT.webp","rarity":"legendary","name":"Trouble Student","id_category_secondary":null,"id_condition":null,"recolor_of":1602}]
+{"id":2186,"id_hero":43,"id_category":12,"id_season":25,"year":null,"image_url":"Kiriko/TROUBLE_STUDENT.webp","rarity":"legendary","name":"Trouble Student","id_category_secondary":null,"id_condition":null,"recolor_of":1602},
+{"id":2187,"id_hero":46,"id_category":19,"id_season":25,"year":null,"image_url":"Domina/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2188,"id_hero":50,"id_category":19,"id_season":25,"year":null,"image_url":"Mizuki/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2189,"id_hero":31,"id_category":19,"id_season":25,"year":null,"image_url":"Sojourn/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null}]
 }
 ]

@@ -21719,3 +21719,179 @@
       id_category_secondary: null
       id_condition: null
       recolor_of: null
+    - id: 2171
+      id_hero: 7
+      id_category: 15
+      id_season: 25
+      year: null
+      image_url: D.Va/LILY_&_PROVIDENCE.webp
+      rarity: ultra
+      name: Lily & Providence
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2172
+      id_hero: 8
+      id_category: 5
+      id_season: 25
+      year: null
+      image_url: Doomfist/RESURGENCE.webp
+      rarity: legendary
+      name: Resurgence
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2173
+      id_hero: 29
+      id_category: 8
+      id_season: 25
+      year: null
+      image_url: Roadhog/NECROTIC_KNIGHT.webp
+      rarity: mythic
+      name: Necrotic Knight
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2174
+      id_hero: 30
+      id_category: 5
+      id_season: 25
+      year: null
+      image_url: Sigma/NEW_EMPIRE.webp
+      rarity: epic
+      name: New Empire
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2175
+      id_hero: 41
+      id_category: 9
+      id_season: 25
+      year: null
+      image_url: Zarya/FORGED_CHAMPION.webp
+      rarity: legendary
+      name: Forged Champion
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2176
+      id_hero: 48
+      id_category: 9
+      id_season: 25
+      year: null
+      image_url: Anran/FORGED_CHAMPION.webp
+      rarity: legendary
+      name: Forged Champion
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2177
+      id_hero: 2
+      id_category: 9
+      id_season: 25
+      year: null
+      image_url: Ashe/FORGED_CHAMPION.webp
+      rarity: legendary
+      name: Forged Champion
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2178
+      id_hero: 10
+      id_category: 15
+      id_season: 25
+      year: null
+      image_url: Freja/RAVEN.webp
+      rarity: legendary
+      name: Raven
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2179
+      id_hero: 32
+      id_category: 15
+      id_season: 25
+      year: null
+      image_url: Soldier_76/ADAM.webp
+      rarity: legendary
+      name: Adam
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2180
+      id_hero: 45
+      id_category: 15
+      id_season: 25
+      year: null
+      image_url: Vendetta/TACHY.webp
+      rarity: legendary
+      name: Tachy
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2181
+      id_hero: 38
+      id_category: 15
+      id_season: 25
+      year: null
+      image_url: Widowmaker/EVE.webp
+      rarity: legendary
+      name: Eve
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2182
+      id_hero: 38
+      id_category: 12
+      id_season: 25
+      year: null
+      image_url: Widowmaker/VICE_PRINCIPAL.webp
+      rarity: legendary
+      name: Vice Principal
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: 1253
+    - id: 2183
+      id_hero: 3
+      id_category: 9
+      id_season: 25
+      year: null
+      image_url: Baptiste/FORGED_CHAMPION.webp
+      rarity: legendary
+      name: Forged Champion
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2184
+      id_hero: 17
+      id_category: 12
+      id_season: 25
+      year: null
+      image_url: Juno/TROUBLE_STUDENT.webp
+      rarity: legendary
+      name: Trouble Student
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: 1610
+    - id: 2185
+      id_hero: 43
+      id_category: 9
+      id_season: 25
+      year: null
+      image_url: Kiriko/FORGED_CHAMPION.webp
+      rarity: legendary
+      name: Forged Champion
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2186
+      id_hero: 43
+      id_category: 12
+      id_season: 25
+      year: null
+      image_url: Kiriko/TROUBLE_STUDENT.webp
+      rarity: legendary
+      name: Trouble Student
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: 1602
