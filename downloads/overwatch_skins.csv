@@ -1992,11 +1992,11 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 2111,3,19,24,null,Baptiste/KAISEKI.webp,legendary,Kaiseki,null,null,1412
 2112,25,19,23,null,Pharah/CAIRO_DETECTIVE.webp,evolution,Cairo Detective,null,null,null
 2113,49,19,24,null,Jetpack_Cat/DREAMY_CUTY_KITTEN.webp,evolution,Dreamy Cuty Kitten,null,null,null
-2114,46,19,24,null,Domina/PRESIDENT.webp,legendary,President,null,null,null
-2115,18,19,24,null,Lifeweaver/ASSISTANT_RESEARCHER.webp,legendary,Assistant Researcher,null,null,null
-2116,19,19,24,null,Lucio/INTERN_ASSISTANT.webp,legendary,Intern Assistant,null,null,null
-2117,33,19,24,null,Sombra/REBEL_LEADER.webp,legendary,Rebel Leader,null,null,null
-2118,34,19,24,null,Symmetra/CHIEF_SCIENTIST.webp,legendary,Chief Scientist,null,null,null
+2114,46,12,25,null,Domina/CODE_EXEC.webp,legendary,Code: Exec,null,null,null
+2115,18,12,25,null,Lifeweaver/CODE_LIFE.webp,legendary,Code: Life,null,null,null
+2116,19,12,25,null,Lucio/CODE_TECH.webp,legendary,Code: Tech,null,null,null
+2117,33,12,25,null,Sombra/CODE_HACK.webp,legendary,Code: Hack,null,null,null
+2118,34,12,25,null,Symmetra/CODE_LITE.webp,legendary,Code: Lite,null,null,null
 2119,53,12,25,null,D.Mon/TECH_WITCH.webp,legendary,Tech Witch,null,null,null
 2120,7,12,25,null,D.Va/HEART_OF_VALOR.webp,legendary,Heart of Valor,null,null,null
 2121,46,12,25,null,Domina/ADVANCED_WEARABLES.webp,legendary,Advanced Wearables,null,null,null
@@ -2068,3 +2068,12 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 2187,46,19,25,null,Domina/BRILLIANT.webp,epic,Brilliant,null,null,null
 2188,50,19,25,null,Mizuki/BRILLIANT.webp,epic,Brilliant,null,null,null
 2189,31,19,25,null,Sojourn/BRILLIANT.webp,epic,Brilliant,null,null,null
+2190,1,19,22,null,Ana/BRILLIANT.webp,epic,Brilliant,null,null,null
+2191,48,19,22,null,Anran/BRILLIANT.webp,epic,Brilliant,null,null,null
+2192,8,19,22,null,Doomfist/BRILLIANT.webp,epic,Brilliant,null,null,null
+2193,6,19,23,null,Cassidy/BRILLIANT.webp,epic,Brilliant,null,null,null
+2194,43,19,23,null,Kiriko/BRILLIANT.webp,epic,Brilliant,null,null,null
+2195,30,19,23,null,Sigma/BRILLIANT.webp,epic,Brilliant,null,null,null
+2196,47,19,24,null,Emre/BRILLIANT.webp,epic,Brilliant,null,null,null
+2197,39,19,24,null,Winston/BRILLIANT.webp,epic,Brilliant,null,null,null
+2198,44,19,24,null,Wuyang/BRILLIANT.webp,epic,Brilliant,null,null,null

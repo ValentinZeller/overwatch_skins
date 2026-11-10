@@ -1992,11 +1992,11 @@
 {"id":2111,"id_hero":3,"id_category":19,"id_season":24,"year":null,"image_url":"Baptiste/KAISEKI.webp","rarity":"legendary","name":"Kaiseki","id_category_secondary":null,"id_condition":null,"recolor_of":1412},
 {"id":2112,"id_hero":25,"id_category":19,"id_season":23,"year":null,"image_url":"Pharah/CAIRO_DETECTIVE.webp","rarity":"evolution","name":"Cairo Detective","id_category_secondary":null,"id_condition":null,"recolor_of":null},
 {"id":2113,"id_hero":49,"id_category":19,"id_season":24,"year":null,"image_url":"Jetpack_Cat/DREAMY_CUTY_KITTEN.webp","rarity":"evolution","name":"Dreamy Cuty Kitten","id_category_secondary":null,"id_condition":null,"recolor_of":null},
-{"id":2114,"id_hero":46,"id_category":19,"id_season":24,"year":null,"image_url":"Domina/PRESIDENT.webp","rarity":"legendary","name":"President","id_category_secondary":null,"id_condition":null,"recolor_of":null},
-{"id":2115,"id_hero":18,"id_category":19,"id_season":24,"year":null,"image_url":"Lifeweaver/ASSISTANT_RESEARCHER.webp","rarity":"legendary","name":"Assistant Researcher","id_category_secondary":null,"id_condition":null,"recolor_of":null},
-{"id":2116,"id_hero":19,"id_category":19,"id_season":24,"year":null,"image_url":"Lucio/INTERN_ASSISTANT.webp","rarity":"legendary","name":"Intern Assistant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
-{"id":2117,"id_hero":33,"id_category":19,"id_season":24,"year":null,"image_url":"Sombra/REBEL_LEADER.webp","rarity":"legendary","name":"Rebel Leader","id_category_secondary":null,"id_condition":null,"recolor_of":null},
-{"id":2118,"id_hero":34,"id_category":19,"id_season":24,"year":null,"image_url":"Symmetra/CHIEF_SCIENTIST.webp","rarity":"legendary","name":"Chief Scientist","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2114,"id_hero":46,"id_category":12,"id_season":25,"year":null,"image_url":"Domina/CODE_EXEC.webp","rarity":"legendary","name":"Code: Exec","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2115,"id_hero":18,"id_category":12,"id_season":25,"year":null,"image_url":"Lifeweaver/CODE_LIFE.webp","rarity":"legendary","name":"Code: Life","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2116,"id_hero":19,"id_category":12,"id_season":25,"year":null,"image_url":"Lucio/CODE_TECH.webp","rarity":"legendary","name":"Code: Tech","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2117,"id_hero":33,"id_category":12,"id_season":25,"year":null,"image_url":"Sombra/CODE_HACK.webp","rarity":"legendary","name":"Code: Hack","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2118,"id_hero":34,"id_category":12,"id_season":25,"year":null,"image_url":"Symmetra/CODE_LITE.webp","rarity":"legendary","name":"Code: Lite","id_category_secondary":null,"id_condition":null,"recolor_of":null},
 {"id":2119,"id_hero":53,"id_category":12,"id_season":25,"year":null,"image_url":"D.Mon/TECH_WITCH.webp","rarity":"legendary","name":"Tech Witch","id_category_secondary":null,"id_condition":null,"recolor_of":null},
 {"id":2120,"id_hero":7,"id_category":12,"id_season":25,"year":null,"image_url":"D.Va/HEART_OF_VALOR.webp","rarity":"legendary","name":"Heart of Valor","id_category_secondary":null,"id_condition":null,"recolor_of":null},
 {"id":2121,"id_hero":46,"id_category":12,"id_season":25,"year":null,"image_url":"Domina/ADVANCED_WEARABLES.webp","rarity":"legendary","name":"Advanced Wearables","id_category_secondary":null,"id_condition":null,"recolor_of":null},
@@ -2067,6 +2067,15 @@
 {"id":2186,"id_hero":43,"id_category":12,"id_season":25,"year":null,"image_url":"Kiriko/TROUBLE_STUDENT.webp","rarity":"legendary","name":"Trouble Student","id_category_secondary":null,"id_condition":null,"recolor_of":1602},
 {"id":2187,"id_hero":46,"id_category":19,"id_season":25,"year":null,"image_url":"Domina/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
 {"id":2188,"id_hero":50,"id_category":19,"id_season":25,"year":null,"image_url":"Mizuki/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
-{"id":2189,"id_hero":31,"id_category":19,"id_season":25,"year":null,"image_url":"Sojourn/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null}]
+{"id":2189,"id_hero":31,"id_category":19,"id_season":25,"year":null,"image_url":"Sojourn/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2190,"id_hero":1,"id_category":19,"id_season":22,"year":null,"image_url":"Ana/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2191,"id_hero":48,"id_category":19,"id_season":22,"year":null,"image_url":"Anran/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2192,"id_hero":8,"id_category":19,"id_season":22,"year":null,"image_url":"Doomfist/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2193,"id_hero":6,"id_category":19,"id_season":23,"year":null,"image_url":"Cassidy/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2194,"id_hero":43,"id_category":19,"id_season":23,"year":null,"image_url":"Kiriko/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2195,"id_hero":30,"id_category":19,"id_season":23,"year":null,"image_url":"Sigma/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2196,"id_hero":47,"id_category":19,"id_season":24,"year":null,"image_url":"Emre/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2197,"id_hero":39,"id_category":19,"id_season":24,"year":null,"image_url":"Winston/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2198,"id_hero":44,"id_category":19,"id_season":24,"year":null,"image_url":"Wuyang/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null}]
 }
 ]

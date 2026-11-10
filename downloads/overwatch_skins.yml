@@ -21895,3 +21895,36 @@
       id_category_secondary: null
       id_condition: null
       recolor_of: 1602
+    - id: 2187
+      id_hero: 46
+      id_category: 19
+      id_season: 25
+      year: null
+      image_url: Domina/BRILLIANT.webp
+      rarity: epic
+      name: Brilliant
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2188
+      id_hero: 50
+      id_category: 19
+      id_season: 25
+      year: null
+      image_url: Mizuki/BRILLIANT.webp
+      rarity: epic
+      name: Brilliant
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null
+    - id: 2189
+      id_hero: 31
+      id_category: 19
+      id_season: 25
+      year: null
+      image_url: Sojourn/BRILLIANT.webp
+      rarity: epic
+      name: Brilliant
+      id_category_secondary: null
+      id_condition: null
+      recolor_of: null

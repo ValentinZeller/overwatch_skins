@@ -876,7 +876,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '';
 		<key Table="skin" Non_unique="1" Key_name="id_category_secondary" Seq_in_index="1" Column_name="id_category_secondary" Collation="A" Cardinality="9" Null="YES" Index_type="BTREE" Comment="" Index_comment="" Visible="YES" />
 		<key Table="skin" Non_unique="1" Key_name="id_condition" Seq_in_index="1" Column_name="id_condition" Collation="A" Cardinality="14" Null="YES" Index_type="BTREE" Comment="" Index_comment="" Visible="YES" />
 		<key Table="skin" Non_unique="1" Key_name="recolor_of_skin" Seq_in_index="1" Column_name="recolor_of" Collation="A" Cardinality="175" Null="YES" Index_type="BTREE" Comment="" Index_comment="" Visible="YES" />
-		<options Name="skin" Engine="InnoDB" Version="10" Row_format="Dynamic" Rows="1941" Avg_row_length="92" Data_length="180224" Max_data_length="0" Index_length="409600" Data_free="0" Auto_increment="2190" Create_time="2026-11-03 19:36:19" Update_time="2026-11-04 12:20:19" Collation="utf8mb4_0900_ai_ci" Create_options="" Comment="" />
+		<options Name="skin" Engine="InnoDB" Version="10" Row_format="Dynamic" Rows="1947" Avg_row_length="92" Data_length="180224" Max_data_length="0" Index_length="409600" Data_free="0" Auto_increment="2199" Create_time="2026-11-03 19:36:19" Update_time="2026-11-10 20:25:22" Collation="utf8mb4_0900_ai_ci" Create_options="" Comment="" />
 	</table_structure>
 	<table_data name="skin">
 	<row>
@@ -25127,12 +25127,12 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '';
 	<row>
 		<field name="id">2114</field>
 		<field name="id_hero">46</field>
-		<field name="id_category">19</field>
-		<field name="id_season">24</field>
+		<field name="id_category">12</field>
+		<field name="id_season">25</field>
 		<field name="year" xsi:nil="true" />
-		<field name="image_url">Domina/PRESIDENT.webp</field>
+		<field name="image_url">Domina/CODE_EXEC.webp</field>
 		<field name="rarity">legendary</field>
-		<field name="name">President</field>
+		<field name="name">Code: Exec</field>
 		<field name="id_category_secondary" xsi:nil="true" />
 		<field name="id_condition" xsi:nil="true" />
 		<field name="recolor_of" xsi:nil="true" />
@@ -25140,12 +25140,12 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '';
 	<row>
 		<field name="id">2115</field>
 		<field name="id_hero">18</field>
-		<field name="id_category">19</field>
-		<field name="id_season">24</field>
+		<field name="id_category">12</field>
+		<field name="id_season">25</field>
 		<field name="year" xsi:nil="true" />
-		<field name="image_url">Lifeweaver/ASSISTANT_RESEARCHER.webp</field>
+		<field name="image_url">Lifeweaver/CODE_LIFE.webp</field>
 		<field name="rarity">legendary</field>
-		<field name="name">Assistant Researcher</field>
+		<field name="name">Code: Life</field>
 		<field name="id_category_secondary" xsi:nil="true" />
 		<field name="id_condition" xsi:nil="true" />
 		<field name="recolor_of" xsi:nil="true" />
@@ -25153,12 +25153,12 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '';
 	<row>
 		<field name="id">2116</field>
 		<field name="id_hero">19</field>
-		<field name="id_category">19</field>
-		<field name="id_season">24</field>
+		<field name="id_category">12</field>
+		<field name="id_season">25</field>
 		<field name="year" xsi:nil="true" />
-		<field name="image_url">Lucio/INTERN_ASSISTANT.webp</field>
+		<field name="image_url">Lucio/CODE_TECH.webp</field>
 		<field name="rarity">legendary</field>
-		<field name="name">Intern Assistant</field>
+		<field name="name">Code: Tech</field>
 		<field name="id_category_secondary" xsi:nil="true" />
 		<field name="id_condition" xsi:nil="true" />
 		<field name="recolor_of" xsi:nil="true" />
@@ -25166,12 +25166,12 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '';
 	<row>
 		<field name="id">2117</field>
 		<field name="id_hero">33</field>
-		<field name="id_category">19</field>
-		<field name="id_season">24</field>
+		<field name="id_category">12</field>
+		<field name="id_season">25</field>
 		<field name="year" xsi:nil="true" />
-		<field name="image_url">Sombra/REBEL_LEADER.webp</field>
+		<field name="image_url">Sombra/CODE_HACK.webp</field>
 		<field name="rarity">legendary</field>
-		<field name="name">Rebel Leader</field>
+		<field name="name">Code: Hack</field>
 		<field name="id_category_secondary" xsi:nil="true" />
 		<field name="id_condition" xsi:nil="true" />
 		<field name="recolor_of" xsi:nil="true" />
@@ -25179,12 +25179,12 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '';
 	<row>
 		<field name="id">2118</field>
 		<field name="id_hero">34</field>
-		<field name="id_category">19</field>
-		<field name="id_season">24</field>
+		<field name="id_category">12</field>
+		<field name="id_season">25</field>
 		<field name="year" xsi:nil="true" />
-		<field name="image_url">Symmetra/CHIEF_SCIENTIST.webp</field>
+		<field name="image_url">Symmetra/CODE_LITE.webp</field>
 		<field name="rarity">legendary</field>
-		<field name="name">Chief Scientist</field>
+		<field name="name">Code: Lite</field>
 		<field name="id_category_secondary" xsi:nil="true" />
 		<field name="id_condition" xsi:nil="true" />
 		<field name="recolor_of" xsi:nil="true" />
@@ -26106,6 +26106,123 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '';
 		<field name="id_season">25</field>
 		<field name="year" xsi:nil="true" />
 		<field name="image_url">Sojourn/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2190</field>
+		<field name="id_hero">1</field>
+		<field name="id_category">19</field>
+		<field name="id_season">22</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Ana/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2191</field>
+		<field name="id_hero">48</field>
+		<field name="id_category">19</field>
+		<field name="id_season">22</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Anran/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2192</field>
+		<field name="id_hero">8</field>
+		<field name="id_category">19</field>
+		<field name="id_season">22</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Doomfist/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2193</field>
+		<field name="id_hero">6</field>
+		<field name="id_category">19</field>
+		<field name="id_season">23</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Cassidy/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2194</field>
+		<field name="id_hero">43</field>
+		<field name="id_category">19</field>
+		<field name="id_season">23</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Kiriko/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2195</field>
+		<field name="id_hero">30</field>
+		<field name="id_category">19</field>
+		<field name="id_season">23</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Sigma/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2196</field>
+		<field name="id_hero">47</field>
+		<field name="id_category">19</field>
+		<field name="id_season">24</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Emre/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2197</field>
+		<field name="id_hero">39</field>
+		<field name="id_category">19</field>
+		<field name="id_season">24</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Winston/BRILLIANT.webp</field>
+		<field name="rarity">epic</field>
+		<field name="name">Brilliant</field>
+		<field name="id_category_secondary" xsi:nil="true" />
+		<field name="id_condition" xsi:nil="true" />
+		<field name="recolor_of" xsi:nil="true" />
+	</row>
+	<row>
+		<field name="id">2198</field>
+		<field name="id_hero">44</field>
+		<field name="id_category">19</field>
+		<field name="id_season">24</field>
+		<field name="year" xsi:nil="true" />
+		<field name="image_url">Wuyang/BRILLIANT.webp</field>
 		<field name="rarity">epic</field>
 		<field name="name">Brilliant</field>
 		<field name="id_category_secondary" xsi:nil="true" />
