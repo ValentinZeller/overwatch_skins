@@ -96,6 +96,7 @@ id,name,role,subrole,release_date,portrait_url
 52,Shion,damage,flanker,16/06/2026,Icon-Shion.webp
 53,D.Mon,tank,stalwart,11/08/2026,Icon-D.Mon.webp
 54,Doctrine,support,survivor,06/10/2026,Icon-Doctrine.webp
+55,Hudson,damage,specialist,08/12/2026,Icon-Hudson.webp
 
 season:
 id,name,start_date,end_date,id_chapter
@@ -124,6 +125,7 @@ id,name,start_date,end_date,id_chapter
 23,S3: Into the Tiger's Den,16/06/2026,11/08/2026,1
 24,S4: Heroes of Busan,11/08/2026,06/10/2026,1
 25,S5: A Grim Doctrine,06/10/2026,08/12/2026,1
+26,S6: Chasing Shadows,08/12/2026,09/02/2027,1
 
 skin:
 id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondary,id_condition,recolor_of
@@ -2077,3 +2079,52 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 2196,47,19,24,null,Emre/BRILLIANT.webp,epic,Brilliant,null,null,null
 2197,39,19,24,null,Winston/BRILLIANT.webp,epic,Brilliant,null,null,null
 2198,44,19,24,null,Wuyang/BRILLIANT.webp,epic,Brilliant,null,null,null
+2199,53,12,26,null,D.Mon/FROSTY.webp,legendary,Frosty,null,null,null
+2200,7,12,26,null,D.Va/KING_OF_DIAMONDS.webp,legendary,King of Diamonds,null,null,null
+2201,46,12,26,null,Domina/WINTER_GALA.webp,legendary,Winter Gala,null,null,null
+2202,8,12,26,null,Doomfist/ANGEL-C0RE.webp,legendary,Angel-C0re,null,null,null
+2203,15,3,26,null,Junker_Queen/HARDCORE_HOLIDAY.webp,legendary,Hardcore Holiday,null,null,null
+2204,20,12,26,null,Mauga/MERRIMENT.webp,legendary,Merriment,null,null,1758
+2205,24,3,26,null,Orisa/POLAR_BEAR.webp,legendary,Polar Bear,null,null,null
+2206,29,3,26,null,Roadhog/WADDLEHOG.webp,epic,Waddlehog,null,null,null
+2207,40,3,26,null,Wrecking_Ball/ORNAMENT.webp,epic,Ornament,null,null,null
+2208,35,3,26,null,Torbjorn/GINGERBREAD.webp,epic,Gingerbread,null,null,null
+2209,48,12,26,null,Anran/WINTER_GALA.webp,legendary,Winter Gala,null,null,null
+2210,2,12,26,null,Ashe/MERRIMENT.webp,legendary,Merriment,null,null,1760
+2211,2,8,26,null,Ashe/SHADOW_CHRYSALIS.webp,mythic,Shadow Chrysalis,null,null,null
+2212,4,5,26,null,Bastion/WAFFLE_CONE.webp,legendary,Waffle Cone,null,null,1766
+2213,9,12,26,null,Echo/ANGEL-C0RE.webp,legendary,Angel-C0re,null,null,null
+2214,47,12,26,null,Emre/NUTCRACKER.webp,legendary,Nutcracker,null,null,null
+2215,10,3,26,null,Freja/REINDEER.webp,legendary,Reindeer,null,null,null
+2216,12,3,26,null,Hanzo/COZY.webp,legendary,Cozy,null,null,null
+2217,16,12,26,null,Junkrat/WILD_CARD.webp,legendary,Wild Card,null,null,null
+2218,25,12,26,null,Pharah/WINTER_GALA.webp,legendary,Winter Gala,null,null,null
+2219,52,12,26,null,Shion/ANGEL-C0RE.webp,legendary,Angel-C0re,null,null,null
+2220,51,12,26,null,Sierra/REINDEER.webp,legendary,Reindeer,null,null,null
+2221,31,17,26,null,Sojourn/STADIUM_ALL-STAR.webp,legendary,Stadium All-Star,null,null,null
+2222,36,12,26,null,Tracer/JACK_OF_CLUBS.webp,legendary,Jack of Clubs,null,null,null
+2223,36,12,26,null,Tracer/MERRIMENT.webp,legendary,Merriment,null,null,1742
+2224,38,12,26,null,Widowmaker/QUEEN_OF_HEARTS.webp,legendary,Queen of Hearts,null,null,null
+2225,1,3,26,null,Ana/ROYAL_WINTER.webp,legendary,Royal Winter,null,null,null
+2226,5,12,26,null,Brigitte/VITAL_SIGNS.webp,legendary,Vital Signs,null,null,null
+2227,14,12,26,null,Illari/VITAL_SIGNS.webp,epic,Vital Signs,null,null,null
+2228,49,12,26,null,Jetpack_Cat/ACE_OF_SPADES.webp,epic,Ace of Spades,null,null,null
+2229,49,12,26,null,Jetpack_Cat/SLEIGHRIDE.webp,legendary,Sleighride,null,null,null
+2230,17,12,26,null,Juno/ANGEL-C0RE.webp,legendary,Angel-C0re,null,null,null
+2231,17,12,26,null,Juno/MERRIMENT.webp,legendary,Merriment,null,null,1759
+2232,43,12,26,null,Kiriko/QUEEN_OF_SPADES.webp,legendary,Queen of Spades,null,null,null
+2233,43,12,26,null,Kiriko/WINTER_GALA.webp,legendary,Winter Gala,null,null,null
+2234,18,12,26,null,Lifeweaver/DARKBLOSSOM.webp,legendary,Darkblossom,null,null,null
+2235,18,12,26,null,Lifeweaver/WINTER_GALA.webp,legendary,Winter Gala,null,null,null
+2236,22,12,26,null,Mercy/ANGEL-C0RE.webp,legendary,Angel-C0re,null,null,null
+2237,22,12,26,null,Mercy/DARKBLOSSOM.webp,legendary,Darkblossom,null,null,null
+2238,22,12,26,null,Mercy/VITAL_SIGNS.webp,legendary,Vital Signs,null,null,null
+2239,50,12,26,null,Mizuki/VITAL_SIGNS.webp,legendary,Vital Signs,null,null,null
+2240,26,18,26,null,Ramattra/EMBER_DEVIL.webp,epic,Ember Devil,null,9,null
+2241,28,18,26,null,Reinhardt/YULE_FATHER.webp,legendary,Yule Father,null,10,null
+2242,55,18,26,null,Hudson/ILLUSIONIST.webp,legendary,Illusionist,null,10,null
+2243,55,16,null,null,Hudson/OVERWATCH.webp,common,Overwatch,null,null,null
+2244,55,16,null,null,Hudson/NIGHTCLUB.webp,rare,Nightclub,null,null,null
+2245,55,16,null,null,Hudson/RAINFALL.webp,rare,Rainfall,null,null,null
+2246,55,16,null,null,Hudson/SMOKESTACK.webp,rare,Smokestack,null,null,null
+2247,55,16,null,null,Hudson/STREETCAR.webp,rare,Streetcar,null,null,null

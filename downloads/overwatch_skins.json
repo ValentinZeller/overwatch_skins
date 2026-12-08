@@ -95,7 +95,8 @@
 {"id":51,"name":"Sierra","role":"damage","subrole":"recon","release_date":"14/04/2026","portrait_url":"Icon-Sierra.webp"},
 {"id":52,"name":"Shion","role":"damage","subrole":"flanker","release_date":"16/06/2026","portrait_url":"Icon-Shion.webp"},
 {"id":53,"name":"D.Mon","role":"tank","subrole":"stalwart","release_date":"11/08/2026","portrait_url":"Icon-D.Mon.webp"},
-{"id":54,"name":"Doctrine","role":"support","subrole":"survivor","release_date":"06/10/2026","portrait_url":"Icon-Doctrine.webp"}]
+{"id":54,"name":"Doctrine","role":"support","subrole":"survivor","release_date":"06/10/2026","portrait_url":"Icon-Doctrine.webp"},
+{"id":55,"name":"Hudson","role":"damage","subrole":"specialist","release_date":"08/12/2026","portrait_url":"Icon-Hudson.webp"}]
 },
 {
 "season":
@@ -123,7 +124,8 @@
 {"id":22,"name":"S2: Summit","start_date":"14/04/2026","end_date":"16/06/2026","id_chapter":1},
 {"id":23,"name":"S3: Into the Tiger's Den","start_date":"16/06/2026","end_date":"11/08/2026","id_chapter":1},
 {"id":24,"name":"S4: Heroes of Busan","start_date":"11/08/2026","end_date":"06/10/2026","id_chapter":1},
-{"id":25,"name":"S5: A Grim Doctrine","start_date":"06/10/2026","end_date":"08/12/2026","id_chapter":1}]
+{"id":25,"name":"S5: A Grim Doctrine","start_date":"06/10/2026","end_date":"08/12/2026","id_chapter":1},
+{"id":26,"name":"S6: Chasing Shadows","start_date":"08/12/2026","end_date":"09/02/2027","id_chapter":1}]
 },
 {
 "skin":
@@ -2076,6 +2078,55 @@
 {"id":2195,"id_hero":30,"id_category":19,"id_season":23,"year":null,"image_url":"Sigma/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
 {"id":2196,"id_hero":47,"id_category":19,"id_season":24,"year":null,"image_url":"Emre/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
 {"id":2197,"id_hero":39,"id_category":19,"id_season":24,"year":null,"image_url":"Winston/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
-{"id":2198,"id_hero":44,"id_category":19,"id_season":24,"year":null,"image_url":"Wuyang/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null}]
+{"id":2198,"id_hero":44,"id_category":19,"id_season":24,"year":null,"image_url":"Wuyang/BRILLIANT.webp","rarity":"epic","name":"Brilliant","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2199,"id_hero":53,"id_category":12,"id_season":26,"year":null,"image_url":"D.Mon/FROSTY.webp","rarity":"legendary","name":"Frosty","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2200,"id_hero":7,"id_category":12,"id_season":26,"year":null,"image_url":"D.Va/KING_OF_DIAMONDS.webp","rarity":"legendary","name":"King of Diamonds","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2201,"id_hero":46,"id_category":12,"id_season":26,"year":null,"image_url":"Domina/WINTER_GALA.webp","rarity":"legendary","name":"Winter Gala","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2202,"id_hero":8,"id_category":12,"id_season":26,"year":null,"image_url":"Doomfist/ANGEL-C0RE.webp","rarity":"legendary","name":"Angel-C0re","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2203,"id_hero":15,"id_category":3,"id_season":26,"year":null,"image_url":"Junker_Queen/HARDCORE_HOLIDAY.webp","rarity":"legendary","name":"Hardcore Holiday","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2204,"id_hero":20,"id_category":12,"id_season":26,"year":null,"image_url":"Mauga/MERRIMENT.webp","rarity":"legendary","name":"Merriment","id_category_secondary":null,"id_condition":null,"recolor_of":1758},
+{"id":2205,"id_hero":24,"id_category":3,"id_season":26,"year":null,"image_url":"Orisa/POLAR_BEAR.webp","rarity":"legendary","name":"Polar Bear","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2206,"id_hero":29,"id_category":3,"id_season":26,"year":null,"image_url":"Roadhog/WADDLEHOG.webp","rarity":"epic","name":"Waddlehog","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2207,"id_hero":40,"id_category":3,"id_season":26,"year":null,"image_url":"Wrecking_Ball/ORNAMENT.webp","rarity":"epic","name":"Ornament","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2208,"id_hero":35,"id_category":3,"id_season":26,"year":null,"image_url":"Torbjorn/GINGERBREAD.webp","rarity":"epic","name":"Gingerbread","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2209,"id_hero":48,"id_category":12,"id_season":26,"year":null,"image_url":"Anran/WINTER_GALA.webp","rarity":"legendary","name":"Winter Gala","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2210,"id_hero":2,"id_category":12,"id_season":26,"year":null,"image_url":"Ashe/MERRIMENT.webp","rarity":"legendary","name":"Merriment","id_category_secondary":null,"id_condition":null,"recolor_of":1760},
+{"id":2211,"id_hero":2,"id_category":8,"id_season":26,"year":null,"image_url":"Ashe/SHADOW_CHRYSALIS.webp","rarity":"mythic","name":"Shadow Chrysalis","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2212,"id_hero":4,"id_category":5,"id_season":26,"year":null,"image_url":"Bastion/WAFFLE_CONE.webp","rarity":"legendary","name":"Waffle Cone","id_category_secondary":null,"id_condition":null,"recolor_of":1766},
+{"id":2213,"id_hero":9,"id_category":12,"id_season":26,"year":null,"image_url":"Echo/ANGEL-C0RE.webp","rarity":"legendary","name":"Angel-C0re","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2214,"id_hero":47,"id_category":12,"id_season":26,"year":null,"image_url":"Emre/NUTCRACKER.webp","rarity":"legendary","name":"Nutcracker","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2215,"id_hero":10,"id_category":3,"id_season":26,"year":null,"image_url":"Freja/REINDEER.webp","rarity":"legendary","name":"Reindeer","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2216,"id_hero":12,"id_category":3,"id_season":26,"year":null,"image_url":"Hanzo/COZY.webp","rarity":"legendary","name":"Cozy","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2217,"id_hero":16,"id_category":12,"id_season":26,"year":null,"image_url":"Junkrat/WILD_CARD.webp","rarity":"legendary","name":"Wild Card","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2218,"id_hero":25,"id_category":12,"id_season":26,"year":null,"image_url":"Pharah/WINTER_GALA.webp","rarity":"legendary","name":"Winter Gala","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2219,"id_hero":52,"id_category":12,"id_season":26,"year":null,"image_url":"Shion/ANGEL-C0RE.webp","rarity":"legendary","name":"Angel-C0re","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2220,"id_hero":51,"id_category":12,"id_season":26,"year":null,"image_url":"Sierra/REINDEER.webp","rarity":"legendary","name":"Reindeer","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2221,"id_hero":31,"id_category":17,"id_season":26,"year":null,"image_url":"Sojourn/STADIUM_ALL-STAR.webp","rarity":"legendary","name":"Stadium All-Star","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2222,"id_hero":36,"id_category":12,"id_season":26,"year":null,"image_url":"Tracer/JACK_OF_CLUBS.webp","rarity":"legendary","name":"Jack of Clubs","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2223,"id_hero":36,"id_category":12,"id_season":26,"year":null,"image_url":"Tracer/MERRIMENT.webp","rarity":"legendary","name":"Merriment","id_category_secondary":null,"id_condition":null,"recolor_of":1742},
+{"id":2224,"id_hero":38,"id_category":12,"id_season":26,"year":null,"image_url":"Widowmaker/QUEEN_OF_HEARTS.webp","rarity":"legendary","name":"Queen of Hearts","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2225,"id_hero":1,"id_category":3,"id_season":26,"year":null,"image_url":"Ana/ROYAL_WINTER.webp","rarity":"legendary","name":"Royal Winter","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2226,"id_hero":5,"id_category":12,"id_season":26,"year":null,"image_url":"Brigitte/VITAL_SIGNS.webp","rarity":"legendary","name":"Vital Signs","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2227,"id_hero":14,"id_category":12,"id_season":26,"year":null,"image_url":"Illari/VITAL_SIGNS.webp","rarity":"epic","name":"Vital Signs","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2228,"id_hero":49,"id_category":12,"id_season":26,"year":null,"image_url":"Jetpack_Cat/ACE_OF_SPADES.webp","rarity":"epic","name":"Ace of Spades","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2229,"id_hero":49,"id_category":12,"id_season":26,"year":null,"image_url":"Jetpack_Cat/SLEIGHRIDE.webp","rarity":"legendary","name":"Sleighride","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2230,"id_hero":17,"id_category":12,"id_season":26,"year":null,"image_url":"Juno/ANGEL-C0RE.webp","rarity":"legendary","name":"Angel-C0re","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2231,"id_hero":17,"id_category":12,"id_season":26,"year":null,"image_url":"Juno/MERRIMENT.webp","rarity":"legendary","name":"Merriment","id_category_secondary":null,"id_condition":null,"recolor_of":1759},
+{"id":2232,"id_hero":43,"id_category":12,"id_season":26,"year":null,"image_url":"Kiriko/QUEEN_OF_SPADES.webp","rarity":"legendary","name":"Queen of Spades","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2233,"id_hero":43,"id_category":12,"id_season":26,"year":null,"image_url":"Kiriko/WINTER_GALA.webp","rarity":"legendary","name":"Winter Gala","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2234,"id_hero":18,"id_category":12,"id_season":26,"year":null,"image_url":"Lifeweaver/DARKBLOSSOM.webp","rarity":"legendary","name":"Darkblossom","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2235,"id_hero":18,"id_category":12,"id_season":26,"year":null,"image_url":"Lifeweaver/WINTER_GALA.webp","rarity":"legendary","name":"Winter Gala","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2236,"id_hero":22,"id_category":12,"id_season":26,"year":null,"image_url":"Mercy/ANGEL-C0RE.webp","rarity":"legendary","name":"Angel-C0re","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2237,"id_hero":22,"id_category":12,"id_season":26,"year":null,"image_url":"Mercy/DARKBLOSSOM.webp","rarity":"legendary","name":"Darkblossom","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2238,"id_hero":22,"id_category":12,"id_season":26,"year":null,"image_url":"Mercy/VITAL_SIGNS.webp","rarity":"legendary","name":"Vital Signs","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2239,"id_hero":50,"id_category":12,"id_season":26,"year":null,"image_url":"Mizuki/VITAL_SIGNS.webp","rarity":"legendary","name":"Vital Signs","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2240,"id_hero":26,"id_category":18,"id_season":26,"year":null,"image_url":"Ramattra/EMBER_DEVIL.webp","rarity":"epic","name":"Ember Devil","id_category_secondary":null,"id_condition":9,"recolor_of":null},
+{"id":2241,"id_hero":28,"id_category":18,"id_season":26,"year":null,"image_url":"Reinhardt/YULE_FATHER.webp","rarity":"legendary","name":"Yule Father","id_category_secondary":null,"id_condition":10,"recolor_of":null},
+{"id":2242,"id_hero":55,"id_category":18,"id_season":26,"year":null,"image_url":"Hudson/ILLUSIONIST.webp","rarity":"legendary","name":"Illusionist","id_category_secondary":null,"id_condition":10,"recolor_of":null},
+{"id":2243,"id_hero":55,"id_category":16,"id_season":null,"year":null,"image_url":"Hudson/OVERWATCH.webp","rarity":"common","name":"Overwatch","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2244,"id_hero":55,"id_category":16,"id_season":null,"year":null,"image_url":"Hudson/NIGHTCLUB.webp","rarity":"rare","name":"Nightclub","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2245,"id_hero":55,"id_category":16,"id_season":null,"year":null,"image_url":"Hudson/RAINFALL.webp","rarity":"rare","name":"Rainfall","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2246,"id_hero":55,"id_category":16,"id_season":null,"year":null,"image_url":"Hudson/SMOKESTACK.webp","rarity":"rare","name":"Smokestack","id_category_secondary":null,"id_condition":null,"recolor_of":null},
+{"id":2247,"id_hero":55,"id_category":16,"id_season":null,"year":null,"image_url":"Hudson/STREETCAR.webp","rarity":"rare","name":"Streetcar","id_category_secondary":null,"id_condition":null,"recolor_of":null}]
 }
 ]
