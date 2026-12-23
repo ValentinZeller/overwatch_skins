@@ -18,7 +18,6 @@ id,name,icon_url,display_legacy_order,display_main_order
 16,Base,base.webp,null,null
 17,Competitive,competitive.webp,null,8
 18,Bundle Special,null,null,6
-19,Exclusive,null,null,null
 
 chapter:
 id,name,start_date
@@ -1767,12 +1766,6 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 1854,44,15,21,null,Wuyang/9S.webp,legendary,9S,null,null,null
 1855,44,9,21,null,Wuyang/ELYSIAN_KEEPER.webp,legendary,Elysian Keeper,null,null,null
 1856,14,12,21,null,Illari/VOIDWALKER.webp,legendary,Voidwalker,null,null,null
-1857,7,19,21,null,D.Va/FERIA_SHEN.webp,legendary,Feria Shen,null,null,null
-1858,10,19,21,null,Freja/SHAYOL_WEI.webp,legendary,Shayol Wei,null,null,null
-1859,27,19,21,null,Reaper/YUESHAN.webp,legendary,Yueshan,null,null,null
-1860,44,19,21,null,Wuyang/WUCHEN.webp,legendary,Wuchen,null,null,null
-1861,38,19,21,null,Widowmaker/VIPER_NING.webp,legendary,Viper Ning,null,null,null
-1862,38,19,21,null,Widowmaker/SCARLET_BRIDE_VIPER.webp,evolution,Scarlet Bride Viper,null,null,null
 1863,7,9,22,null,D.Va/FLAMEBOUND.webp,legendary,Flamebound,null,null,412
 1864,7,12,22,null,D.Va/RAINY_DAY.webp,legendary,Rainy Day,null,null,null
 1865,8,12,22,null,Doomfist/CRIMSON_COURT.webp,legendary,Crimson Court,null,null,null
@@ -1957,7 +1950,7 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 2073,22,12,24,null,Mercy/FANCY_FANGS.webp,legendary,Fancy Fangs,null,null,null
 2074,22,12,24,null,Mercy/PIXEL_STAR.webp,legendary,Pixel Star,null,null,null
 2075,23,3,24,null,Moira/CYBER_CHIC.webp,legendary,Cyber Chic,null,null,null
-2076,23,12,24,null,Moira/NEZHA_REBORN.webp,legendary,Nezha Reborn,null,null,null
+2076,44,12,24,null,Wuyang/NEZHA_REBORN.webp,legendary,Nezha Reborn,null,null,null
 2077,42,3,24,null,Zenyatta/CYBER_CAT.webp,epic,Cyber Cat,null,null,null
 2078,46,9,24,null,Domina/STARLIGHT_CHAMPION.webp,legendary,Starlight Champion,null,null,null
 2079,29,12,24,null,Roadhog/METALCORE.webp,legendary,Metalcore,null,null,null
@@ -1985,15 +1978,6 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 2102,17,15,24,null,Juno/PUREFLOW.webp,legendary,Pureflow,null,null,1554
 2103,22,15,24,null,Mercy/PUREFLOW.webp,legendary,Pureflow,null,null,1560
 2104,14,15,24,null,Illari/PUREFLOW.webp,legendary,Pureflow,null,null,1553
-2105,20,19,24,null,Mauga/ALOHA_PORT-DE-PAIX.webp,legendary,Aloha Port-de-Paix,null,null,1436
-2106,7,19,24,null,D.Va/SPLASH_SURFER.webp,legendary,Splash Surfer,null,null,64
-2107,38,19,24,null,Widowmaker/DEATHSTALKER.webp,legendary,Deathstalker,null,null,139
-2108,37,19,24,null,Venture/ABYSSWALKER.webp,legendary,Abysswalker,null,null,1849
-2109,17,19,24,null,Juno/SPLASH_TEO_MINH.webp,legendary,Splash Teo Minh,null,null,1610
-2110,19,19,24,null,Lucio/URBAN_HOPPER.webp,legendary,Urban Hopper,null,null,1645
-2111,3,19,24,null,Baptiste/KAISEKI.webp,legendary,Kaiseki,null,null,1412
-2112,25,19,23,null,Pharah/CAIRO_DETECTIVE.webp,evolution,Cairo Detective,null,null,null
-2113,49,19,24,null,Jetpack_Cat/DREAMY_CUTY_KITTEN.webp,evolution,Dreamy Cuty Kitten,null,null,null
 2114,46,12,25,null,Domina/CODE_EXEC.webp,legendary,Code: Exec,null,null,null
 2115,18,12,25,null,Lifeweaver/CODE_LIFE.webp,legendary,Code: Life,null,null,null
 2116,19,12,25,null,Lucio/CODE_TECH.webp,legendary,Code: Tech,null,null,null
@@ -2040,16 +2024,6 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 2157,54,16,null,null,Doctrine/GIRINHI.webp,rare,Girinhi,null,null,null
 2158,54,16,null,null,Doctrine/PEPURU.webp,rare,Pepuru,null,null,null
 2159,54,16,null,null,Doctrine/YERO.webp,rare,Yero,null,null,null
-2160,52,19,25,null,Shion/ARBITER.webp,evolution,Arbiter,null,null,null
-2161,47,19,25,null,Emre/CONSUL.webp,legendary,Consul,null,null,null
-2162,43,19,25,null,Kiriko/HIGH_PRIEST.webp,legendary,High Priest,null,null,null
-2163,53,19,25,null,D.Mon/HOLY_MAIDEN.webp,legendary,Holy Maiden,null,null,null
-2164,27,19,25,null,Reaper/PURGE_OFFICIALS.webp,legendary,Purge Officials,null,null,null
-2165,6,19,25,null,Cassidy/GHOST_GUARD.webp,legendary,Ghost Guard,null,null,250
-2166,23,19,25,null,Moira/BLOOD_SACRIFICE.webp,legendary,Blood Sacrifice,null,null,268
-2167,22,19,25,null,Mercy/CEREMONIAL_ATTIRE.webp,legendary,Ceremonial Attire,null,null,281
-2168,2,19,25,null,Ashe/MIDNIGHT_HEROINE.webp,legendary,Midnight Heroine,null,null,273
-2169,7,19,25,null,D.Va/FLOWER_SPIRIT_FOX.webp,legendary,Flower Spirit Fox,null,null,143
 2170,8,16,25,null,Doomfist/NEW_EVOLUTION.webp,common,New Evolution,null,null,null
 2171,7,15,25,null,D.Va/LILY_&_PROVIDENCE.webp,ultra,Lily & Providence,null,null,null
 2172,8,5,25,null,Doomfist/RESURGENCE.webp,legendary,Resurgence,null,null,null
@@ -2067,18 +2041,6 @@ id,id_hero,id_category,id_season,year,image_url,rarity,name,id_category_secondar
 2184,17,12,25,null,Juno/TROUBLE_STUDENT.webp,legendary,Trouble Student,null,null,1610
 2185,43,9,25,null,Kiriko/FORGED_CHAMPION.webp,legendary,Forged Champion,null,null,null
 2186,43,12,25,null,Kiriko/TROUBLE_STUDENT.webp,legendary,Trouble Student,null,null,1602
-2187,46,19,25,null,Domina/BRILLIANT.webp,epic,Brilliant,null,null,null
-2188,50,19,25,null,Mizuki/BRILLIANT.webp,epic,Brilliant,null,null,null
-2189,31,19,25,null,Sojourn/BRILLIANT.webp,epic,Brilliant,null,null,null
-2190,1,19,22,null,Ana/BRILLIANT.webp,epic,Brilliant,null,null,null
-2191,48,19,22,null,Anran/BRILLIANT.webp,epic,Brilliant,null,null,null
-2192,8,19,22,null,Doomfist/BRILLIANT.webp,epic,Brilliant,null,null,null
-2193,6,19,23,null,Cassidy/BRILLIANT.webp,epic,Brilliant,null,null,null
-2194,43,19,23,null,Kiriko/BRILLIANT.webp,epic,Brilliant,null,null,null
-2195,30,19,23,null,Sigma/BRILLIANT.webp,epic,Brilliant,null,null,null
-2196,47,19,24,null,Emre/BRILLIANT.webp,epic,Brilliant,null,null,null
-2197,39,19,24,null,Winston/BRILLIANT.webp,epic,Brilliant,null,null,null
-2198,44,19,24,null,Wuyang/BRILLIANT.webp,epic,Brilliant,null,null,null
 2199,53,12,26,null,D.Mon/FROSTY.webp,legendary,Frosty,null,null,null
 2200,7,12,26,null,D.Va/KING_OF_DIAMONDS.webp,legendary,King of Diamonds,null,null,null
 2201,46,12,26,null,Domina/WINTER_GALA.webp,legendary,Winter Gala,null,null,null

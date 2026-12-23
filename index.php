@@ -22,8 +22,9 @@
     </div>
     <?php include('template/hero_selection.php') ?>
     <p>Visualization of skins distribution in Overwatch with settings and filters to customize the visual.</p>
+    <p>Exclusive Korean and Chinese skins can be viewed here : <a href="https://taloncf.xiaoyouwanshiwu.com/skins">Talon Archives</a></p>
     <p>Report issues or suggest features on <a href="https://github.com/ValentinZeller/overwatch_skins/issues">GitHub</a></p>
-    <p>Last update: 08/12/2026 - 2026 Season 6</p>
+    <p>Last update: 23/12/2026 - 2026 Season 6</p>
     <footer>
         <p>Created by <a href="https://github.com/ValentinZeller">Foxy_Jr</a></p>
     </footer>
